@@ -1,0 +1,10 @@
+# Python 3.10+
+# audio/mix.py, tools/zarf.py, tools/bosluk_kes.py, tools/olc.py
+numpy
+opencv-python-headless
+# tools/kelime_saat.py (Whisper word times): faster-whisper first
+faster-whisper
+# fallback for kelime_saat.py when faster-whisper is not installed
+# torch
+# transformers
+# librosa

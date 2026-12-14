@@ -1,0 +1,18 @@
+{
+ "tulumba": {
+  "sure_sn": 36.97,
+  "video": "tulumba.mp4",
+  "kontrast": 0.723,
+  "parlak_pct": 2.29,
+  "isikli_pct": 75.7,
+  "sicak_pct": 61.4,
+  "soguk_pct": 38.0,
+  "ikili_pct": 35.1,
+  "hale": {
+   "4px": 0.799,
+   "10px": 0.767,
+   "20px": 0.712,
+   "40px": 0.478
+  }
+ }
+}

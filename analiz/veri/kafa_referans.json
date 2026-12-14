@@ -1,0 +1,21 @@
+{
+ "not": "Elle ölçüldü: duraklatılmış referans karelerine cetvel çizgileri kondu. Oranlar kafa yüksekliğine ya da genişliğine göre. r01 karakterleri kar elbisesi / şapka nedeniyle ölçüme alınmadı.",
+ "ornek_sayisi": 11,
+ "kaynak_videolar": ["r02", "r03", "r04"],
+ "kafa_yukseklik_genislik": [0.89, 0.92],
+ "kafa_boy_orani": [0.29, 0.31],
+ "boy_kafa": [3.2, 3.4],
+ "govde_yukseklik_kafa": [0.9, 1.05],
+ "govde_genislik_kafa_genisligi": [0.8, 1.0],
+ "bacak_boy_orani": [0.41, 0.45],
+ "uzuv_kalinligi_kafa_genisligi": 0.063,
+ "goz_y_kafa_tepesinden": [0.55, 0.57],
+ "agiz_y_kafa_tepesinden": [0.74, 0.82],
+ "gozler_arasi_kafa_genisligi": 0.26,
+ "dis_cizgi_alt_ust_orani": 2.0,
+ "renk": {
+  "aydinlik_taraf_sicak_isik_r02": [239, 201, 141],
+  "golge_hilali_gece_r04": [96, 71, 117],
+  "dis_cizgi": [31, 23, 25]
+ }
+}
