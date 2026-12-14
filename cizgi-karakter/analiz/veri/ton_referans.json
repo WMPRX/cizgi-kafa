@@ -1,0 +1,54 @@
+{
+ "r01": {
+  "sure_sn": 74.03,
+  "kirmizi": 16.4,
+  "sari-turuncu": 9.6,
+  "yesil": 0.0,
+  "camgobegi": 0.8,
+  "mavi": 63.0,
+  "mor-pembe": 10.1,
+  "en_buyuk_p50": 74.1,
+  "aile_p50": 2.0,
+  "sicak_toplam": 26.0,
+  "soguk_toplam": 63.8
+ },
+ "r02": {
+  "sure_sn": 77.5,
+  "kirmizi": 24.1,
+  "sari-turuncu": 41.3,
+  "yesil": 3.0,
+  "camgobegi": 1.9,
+  "mavi": 26.0,
+  "mor-pembe": 3.8,
+  "en_buyuk_p50": 57.1,
+  "aile_p50": 2.0,
+  "sicak_toplam": 65.4,
+  "soguk_toplam": 27.9
+ },
+ "r03": {
+  "sure_sn": 66.17,
+  "kirmizi": 6.6,
+  "sari-turuncu": 42.8,
+  "yesil": 2.4,
+  "camgobegi": 8.6,
+  "mavi": 37.1,
+  "mor-pembe": 2.4,
+  "en_buyuk_p50": 77.1,
+  "aile_p50": 2.0,
+  "sicak_toplam": 49.4,
+  "soguk_toplam": 45.7
+ },
+ "r04": {
+  "sure_sn": 68.03,
+  "kirmizi": 29.7,
+  "sari-turuncu": 43.2,
+  "yesil": 8.7,
+  "camgobegi": 3.8,
+  "mavi": 8.8,
+  "mor-pembe": 5.7,
+  "en_buyuk_p50": 52.8,
+  "aile_p50": 3.0,
+  "sicak_toplam": 72.9,
+  "soguk_toplam": 12.6
+ }
+}

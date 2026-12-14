@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>cizgi-karakter — karakter sayfası</title>
+<style>@font-face{font-family:"Altyazi";font-weight:800;src:url(/engine/fonts/montserrat-latin-ext-800-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"Altyazi";font-weight:800;src:url(/engine/fonts/montserrat-latin-800-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+html,body{margin:0;background:#8d86a8} canvas{display:block}</style>
+<script type="importmap">
+{ "imports": { "three": "/engine/node_modules/three/build/three.module.js", "three/addons/": "/engine/node_modules/three/examples/jsm/" } }
+</script>
+</head>
+<body>
+<canvas id="sheet"></canvas>
+<script type="module">
+// Character sheet: every look of a story × every expression, on one page. Check faces here before rendering a video.
+//   /engine/faces.html?story=tulumba[&zoom=1]   (zoom=1: heads only)   ->  node faces.mjs tulumba
+import * as THREE from 'three';
+import { Toon } from '/engine/src/toon.js';
+const q = new URLSearchParams(location.search), story = q.get('story') || 'tulumba', zoom = q.has('zoom');
+const { LOOK } = await import(`/stories/${story}/story.js`);
+const scene = new THREE.Scene();
+const POSES = [
+  { expr: 'neutral' }, { expr: 'deadpan', look: .6 }, { expr: 'smug', look: .7 }, { expr: 'focused', look: -.6, lookY: .6 }, { expr: 'angry', look: .4 },
+  { expr: 'surprised', look: -.3, sweat: 1 }, { expr: 'worried', look: .5 }, { expr: 'smile', look: -.7, armR: [120, 30] },
+  { expr: 'laugh', mouth: .8 }, { expr: 'grin', look: .3 }, { expr: 'squint', look: -.2 }, { expr: 'sad', look: .2 },
+  { expr: 'neutral', mouth: .7, look: .8, lit: 1, key: '#ffc890', keyA: .7, shade: '#6a5a9a', core: .6 },
+  { expr: 'proud', blink: 1 },
+];
+const names = Object.keys(LOOK), cw = zoom ? 300 : 230, chh = zoom ? 300 : 440;
+const c = document.getElementById('sheet'); c.width = cw * POSES.length; c.height = chh * names.length; const g = c.getContext('2d');
+g.fillStyle = '#8d86a8'; g.fillRect(0, 0, c.width, c.height);
+names.forEach((n, r) => {
+  const t = new Toon(LOOK[n], scene);
+  POSES.forEach((p, i) => {
+    t.draw({ armL: [14, 10], armR: [14, 10], ...p });
+    const S = t.c.width / 768;                                   // canvas px per design unit
+    if (zoom) g.drawImage(t.c, 144 * S, 90 * S, 480 * S, 480 * S, i * cw, r * chh, cw, chh);
+    else g.drawImage(t.c, 70 * S, 0, 628 * S, 1184 * S, i * cw, r * chh, cw, chh);
+    g.fillStyle = '#fff'; g.font = '600 15px sans-serif'; g.fillText(`${n} · ${p.expr}`, i * cw + 8, r * chh + 18);
+  });
+});
+window.__ready = true;
+</script>
+</body>
+</html>

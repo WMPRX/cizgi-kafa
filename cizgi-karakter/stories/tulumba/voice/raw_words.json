@@ -1,0 +1,480 @@
+{
+ "words": [
+  {
+   "word": "1854'te",
+   "start": 1.08,
+   "end": 1.8
+  },
+  {
+   "word": "Londra'da",
+   "start": 1.8,
+   "end": 2.46
+  },
+  {
+   "word": "bir",
+   "start": 2.46,
+   "end": 2.68
+  },
+  {
+   "word": "sokak",
+   "start": 2.68,
+   "end": 2.94
+  },
+  {
+   "word": "koleradan",
+   "start": 2.94,
+   "end": 3.36
+  },
+  {
+   "word": "kırılırken,",
+   "start": 3.36,
+   "end": 4.24
+  },
+  {
+   "word": "köşedeki",
+   "start": 4.44,
+   "end": 4.82
+  },
+  {
+   "word": "bira",
+   "start": 4.82,
+   "end": 5.12
+  },
+  {
+   "word": "fabrikasında",
+   "start": 5.12,
+   "end": 5.72
+  },
+  {
+   "word": "tek",
+   "start": 5.72,
+   "end": 5.98
+  },
+  {
+   "word": "bir",
+   "start": 5.98,
+   "end": 6.12
+  },
+  {
+   "word": "işçi",
+   "start": 6.12,
+   "end": 6.36
+  },
+  {
+   "word": "bile",
+   "start": 6.36,
+   "end": 6.54
+  },
+  {
+   "word": "hastalanmadı.",
+   "start": 6.54,
+   "end": 7.36
+  },
+  {
+   "word": "Bakın,",
+   "start": 7.84,
+   "end": 8.3
+  },
+  {
+   "word": "mahalle",
+   "start": 8.42,
+   "end": 8.72
+  },
+  {
+   "word": "suyunu",
+   "start": 8.72,
+   "end": 9.22
+  },
+  {
+   "word": "tek",
+   "start": 9.22,
+   "end": 9.5
+  },
+  {
+   "word": "bir",
+   "start": 9.5,
+   "end": 9.7
+  },
+  {
+   "word": "tulumbadan",
+   "start": 9.7,
+   "end": 10.12
+  },
+  {
+   "word": "çekiyordu.",
+   "start": 10.12,
+   "end": 10.8
+  },
+  {
+   "word": "Doktor",
+   "start": 11.26,
+   "end": 11.6
+  },
+  {
+   "word": "John",
+   "start": 11.7,
+   "end": 11.9
+  },
+  {
+   "word": "Snow,",
+   "start": 11.9,
+   "end": 12.16
+  },
+  {
+   "word": "ölenlerin",
+   "start": 12.46,
+   "end": 12.88
+  },
+  {
+   "word": "evlerini",
+   "start": 12.88,
+   "end": 13.24
+  },
+  {
+   "word": "haritada",
+   "start": 13.24,
+   "end": 13.9
+  },
+  {
+   "word": "tek",
+   "start": 13.9,
+   "end": 14.14
+  },
+  {
+   "word": "tek",
+   "start": 14.14,
+   "end": 14.3
+  },
+  {
+   "word": "işaretledi.",
+   "start": 14.3,
+   "end": 15.34
+  },
+  {
+   "word": "Noktaların",
+   "start": 15.52,
+   "end": 16.06
+  },
+  {
+   "word": "hepsi",
+   "start": 16.06,
+   "end": 16.64
+  },
+  {
+   "word": "o",
+   "start": 16.64,
+   "end": 16.92
+  },
+  {
+   "word": "tulumbanın",
+   "start": 17.04,
+   "end": 17.4
+  },
+  {
+   "word": "çevresindeydi.",
+   "start": 17.4,
+   "end": 18.36
+  },
+  {
+   "word": "Yetkililer",
+   "start": 18.8,
+   "end": 19.26
+  },
+  {
+   "word": "güldü:",
+   "start": 19.26,
+   "end": 19.88
+  },
+  {
+   "word": "\"Hastalık",
+   "start": 20.04,
+   "end": 20.5
+  },
+  {
+   "word": "pis",
+   "start": 20.5,
+   "end": 20.76
+  },
+  {
+   "word": "havadan",
+   "start": 20.96,
+   "end": 21.18
+  },
+  {
+   "word": "bulaşır,",
+   "start": 21.18,
+   "end": 21.72
+  },
+  {
+   "word": "sudan",
+   "start": 21.94,
+   "end": 22.24
+  },
+  {
+   "word": "değil!\"",
+   "start": 22.24,
+   "end": 22.46
+  },
+  {
+   "word": "Ama",
+   "start": 22.98,
+   "end": 23.22
+  },
+  {
+   "word": "Snow",
+   "start": 23.22,
+   "end": 23.62
+  },
+  {
+   "word": "fabrikanın",
+   "start": 23.62,
+   "end": 24.34
+  },
+  {
+   "word": "sahibine",
+   "start": 24.34,
+   "end": 24.72
+  },
+  {
+   "word": "sordu.",
+   "start": 24.72,
+   "end": 25.16
+  },
+  {
+   "word": "İşçiler",
+   "start": 25.6,
+   "end": 26.1
+  },
+  {
+   "word": "tulumbaya",
+   "start": 26.1,
+   "end": 26.62
+  },
+  {
+   "word": "hiç",
+   "start": 26.62,
+   "end": 26.84
+  },
+  {
+   "word": "gitmiyordu.",
+   "start": 26.84,
+   "end": 27.36
+  },
+  {
+   "word": "Fabrikanın",
+   "start": 27.9,
+   "end": 28.56
+  },
+  {
+   "word": "kendi",
+   "start": 28.56,
+   "end": 28.78
+  },
+  {
+   "word": "kuyusu",
+   "start": 28.78,
+   "end": 29.1
+  },
+  {
+   "word": "vardı,",
+   "start": 29.1,
+   "end": 29.36
+  },
+  {
+   "word": "susayan",
+   "start": 29.36,
+   "end": 30.08
+  },
+  {
+   "word": "bira",
+   "start": 30.08,
+   "end": 30.32
+  },
+  {
+   "word": "içiyordu.",
+   "start": 30.32,
+   "end": 31.06
+  },
+  {
+   "word": "Sonunda",
+   "start": 31.54,
+   "end": 32.08
+  },
+  {
+   "word": "tulumbanın",
+   "start": 32.08,
+   "end": 32.68
+  },
+  {
+   "word": "kolu",
+   "start": 32.68,
+   "end": 32.84
+  },
+  {
+   "word": "söküldü.",
+   "start": 32.84,
+   "end": 33.62
+  },
+  {
+   "word": "Bakın,",
+   "start": 34.06,
+   "end": 34.3
+  },
+  {
+   "word": "kuyunun",
+   "start": 34.3,
+   "end": 34.8
+  },
+  {
+   "word": "hemen",
+   "start": 34.8,
+   "end": 35.16
+  },
+  {
+   "word": "yanında",
+   "start": 35.16,
+   "end": 35.68
+  },
+  {
+   "word": "çatlak",
+   "start": 35.68,
+   "end": 36.2
+  },
+  {
+   "word": "bir",
+   "start": 36.2,
+   "end": 36.38
+  },
+  {
+   "word": "lağım",
+   "start": 36.38,
+   "end": 36.6
+  },
+  {
+   "word": "çukuru",
+   "start": 36.6,
+   "end": 36.84
+  },
+  {
+   "word": "vardı.",
+   "start": 36.84,
+   "end": 37.18
+  },
+  {
+   "word": "Pislik",
+   "start": 37.68,
+   "end": 38.08
+  },
+  {
+   "word": "toprağın",
+   "start": 38.08,
+   "end": 38.58
+  },
+  {
+   "word": "altından",
+   "start": 38.58,
+   "end": 38.94
+  },
+  {
+   "word": "süzülüp",
+   "start": 38.94,
+   "end": 39.54
+  },
+  {
+   "word": "içme",
+   "start": 39.54,
+   "end": 39.94
+  },
+  {
+   "word": "suyuna",
+   "start": 39.94,
+   "end": 40.18
+  },
+  {
+   "word": "karışıyordu.",
+   "start": 40.18,
+   "end": 40.9
+  },
+  {
+   "word": "Su",
+   "start": 41.44,
+   "end": 41.54
+  },
+  {
+   "word": "berrak",
+   "start": 41.54,
+   "end": 41.84
+  },
+  {
+   "word": "görünüyordu,",
+   "start": 41.84,
+   "end": 42.58
+  },
+  {
+   "word": "ama",
+   "start": 42.88,
+   "end": 42.96
+  },
+  {
+   "word": "mikrop",
+   "start": 42.96,
+   "end": 43.3
+  },
+  {
+   "word": "gözle",
+   "start": 43.3,
+   "end": 43.66
+  },
+  {
+   "word": "görünmez.",
+   "start": 43.66,
+   "end": 44.16
+  },
+  {
+   "word": "İşçileri",
+   "start": 44.66,
+   "end": 45.08
+  },
+  {
+   "word": "kurtaran",
+   "start": 45.08,
+   "end": 45.52
+  },
+  {
+   "word": "bira",
+   "start": 45.52,
+   "end": 45.86
+  },
+  {
+   "word": "değildi.",
+   "start": 45.86,
+   "end": 46.38
+  },
+  {
+   "word": "O",
+   "start": 46.74,
+   "end": 46.86
+  },
+  {
+   "word": "tulumbadan",
+   "start": 46.86,
+   "end": 47.5
+  },
+  {
+   "word": "hiç",
+   "start": 47.5,
+   "end": 47.72
+  },
+  {
+   "word": "su",
+   "start": 47.72,
+   "end": 47.9
+  },
+  {
+   "word": "içmemeleriydi.",
+   "start": 47.9,
+   "end": 48.5
+  }
+ ],
+ "duration": 48.762
+}

@@ -1,0 +1,22 @@
+{
+ "r01": {
+  "sure_sn": 74.03,
+  "donen_pct": 61.7,
+  "aci_p90_kare": 0.264
+ },
+ "r02": {
+  "sure_sn": 77.5,
+  "donen_pct": 37.5,
+  "aci_p90_kare": 0.149
+ },
+ "r03": {
+  "sure_sn": 66.17,
+  "donen_pct": 64.7,
+  "aci_p90_kare": 0.638
+ },
+ "r04": {
+  "sure_sn": 68.03,
+  "donen_pct": 47.7,
+  "aci_p90_kare": 0.144
+ }
+}
